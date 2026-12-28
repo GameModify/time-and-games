@@ -8,9 +8,10 @@
     <a href="docs/tracking.md">Подключение</a>
   </p>
   <p>
-    <img alt="Node.js 24.12+" src="https://img.shields.io/badge/Node.js-24.12%2B-43853d?style=flat-square" />
-    <img alt="TypeScript strict" src="https://img.shields.io/badge/TypeScript-strict-3178c6?style=flat-square" />
-    <img alt="Локальное хранение" src="https://img.shields.io/badge/данные-локально-8e77ff?style=flat-square" />
+    <a href="https://vuejs.org/"><img alt="Vue 3" src="docs/badges/vue.svg" /></a>
+    <a href="https://www.typescriptlang.org/tsconfig/strict.html"><img alt="TypeScript strict" src="docs/badges/typescript.svg" /></a>
+    <a href="https://nodejs.org/en/download"><img alt="Node.js 24.12+" src="docs/badges/nodejs.svg" /></a>
+    <a href="https://www.sqlite.org/"><img alt="SQLite Локально" src="docs/badges/storage.svg" /></a>
   </p>
 </div>
 

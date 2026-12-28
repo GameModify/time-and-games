@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="153" height="24" role="img" aria-label="SQLite Локально">
+  <title>SQLite Локально</title>
+  <rect width="74" height="24" fill="#222b36"/>
+  <rect x="74" width="79" height="24" fill="#7051bd"/>
+  <g fill="none" stroke="#c3b4ff" stroke-width="1.5"><ellipse cx="15" cy="7" rx="6" ry="2.5"/><path d="M9 7v10a6 2.5 0 0 0 12 0V7M9 12a6 2.5 0 0 0 12 0"/></g>
+  <g fill="#fff" font-family="Verdana, DejaVu Sans, sans-serif" font-size="12">
+    <text x="29" y="16">SQLite</text>
+    <text x="113.5" y="16" text-anchor="middle">Локально</text>
+  </g>
+</svg>

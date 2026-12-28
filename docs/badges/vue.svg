@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="81" height="24" role="img" aria-label="Vue 3">
+  <title>Vue 3</title>
+  <rect width="58" height="24" fill="#222b36"/>
+  <rect x="58" width="23" height="24" fill="#287957"/>
+  <!-- https://vuejs.org/logo.svg -->
+  <svg x="7" y="4" width="16" height="16" viewBox="0 0 128 128"><path fill="#42B883" d="M78.8,10L64,35.4L49.2,10H0l64,110l64-110C128,10,78.8,10,78.8,10z" />
+  <path fill="#35495E" d="M78.8,10L64,35.4L49.2,10H25.6L64,76l38.4-66H78.8z" />
+</svg>
+  <g fill="#fff" font-family="Verdana, DejaVu Sans, sans-serif" font-size="12">
+    <text x="29" y="16">Vue</text>
+    <text x="69.5" y="16" text-anchor="middle">3</text>
+  </g>
+</svg>
